@@ -1,0 +1,28 @@
+[project]
+name = "pythonproject1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = "==3.11.*"
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-community>=0.4.1",
+    "langchain-openai>=1.2.0",
+    "langgraph-cli[inmem]>=0.4.24",
+    "pydantic>=2.7,<3.0",
+    "pymilvus>=2.4.0",  # Milvus向量数据库
+    "pymysql>=1.1.0",   # MySQL数据库
+    "FlagEmbedding>=1.2.10",  # BGE重排序模型
+    "sentence-transformers>=2.7.0",  # 嵌入模型
+    "streamlit>=1.30.0",  # Web界面
+    "pypdf>=3.17.0",  # PDF解析
+    "beautifulsoup4>=4.12.0",  # HTML解析
+    "requests>=2.31.0",  # HTTP请求
+    "unstructured>=0.10.0",  # 非结构化文档处理
+    "openpyxl>=3.1.0",  # Excel文件处理
+    "python-docx>=1.0.0",  # Word文档处理
+    "jieba",
+    "langchain-tavily>=0.2.18",
+    "dashscope>=1.25.19",
+    "chromadb>=1.5.9",
+]
